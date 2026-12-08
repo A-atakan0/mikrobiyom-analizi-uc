@@ -1,0 +1,18 @@
+# Conda environment for this analysis.
+# Versions of the original run were not recorded, so they are not pinned.
+# Create with: conda env create -f environment.yml
+name: microbiome-uc
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - nanoplot
+  - chopper
+  - emu
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - openpyxl
